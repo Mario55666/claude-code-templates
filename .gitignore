@@ -10,7 +10,9 @@
 .claude/hooks/*
 !.claude/hooks/telegram-pr-webhook.py
 .claude/commands/opsx/
-.claude/skills/
+.claude/skills/*
+# Exception: Spec Kit (spec-driven development) skills installed via `specify init`.
+!.claude/skills/speckit-*/
 
 # Database related files
 *.db
